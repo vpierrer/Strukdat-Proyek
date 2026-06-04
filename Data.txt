@@ -1,0 +1,28 @@
+# Data Lokasi dan Rute Logistik
+# Format:
+#   LOKASI <nama lokasi>
+#   RUTE <id_asal> <id_tujuan> <jarak_km>
+#
+# Catatan: ID lokasi dimulai dari 0 sesuai urutan LOKASI di bawah
+ 
+# === Daftar Lokasi ===
+LOKASI Gudang Utama
+LOKASI Toko A
+LOKASI Toko B
+LOKASI Toko C
+LOKASI Pabrik Pusat
+ 
+# === Daftar Rute (ID Asal -> ID Tujuan : Jarak km) ===
+# Gudang Utama (0) -> Toko A (1)
+RUTE 0 1 12.5
+# Gudang Utama (0) -> Toko B (2)
+RUTE 0 2 8.3
+# Toko A (1) -> Toko C (3)
+RUTE 1 3 5.7
+# Toko B (2) -> Toko C (3)
+RUTE 2 3 4.1
+# Pabrik Pusat (4) -> Gudang Utama (0)
+RUTE 4 0 20.0
+# Pabrik Pusat (4) -> Toko B (2)
+RUTE 4 2 15.8
+ 
